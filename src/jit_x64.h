@@ -7,7 +7,7 @@
 #include <cstring>
 #include <deque>
 #include <functional>
-#include <limits>
+#include <climits>
 #include <memory>
 #include <optional>
 #include <stack>
